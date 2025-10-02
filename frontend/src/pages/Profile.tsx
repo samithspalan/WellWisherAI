@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom"; // Import useNavigate
 import API from "../api.ts"; // axios instance
+import WellnessDashboard from "@/components/WellnessDashboard.tsx";
 
 interface User {
   _id: string;
@@ -90,6 +91,9 @@ const Profile: React.FC = () => {
         <div className="absolute bottom-1/4 right-1/4 w-40 h-40 bg-white/10 rounded-full blur-xl"></div>
 
         <div className="relative z-10 p-8 text-white">
+          <button className="bg-gray-700 hover:bg-gray-600  text-white font-bold py-2 px-4 rounded-lg " onClick={() => navigate('/')}>
+            Back
+          </button>
           <div className="flex flex-col items-center">
             <div className="w-24 h-24 rounded-full bg-gray-700 flex items-center justify-center border-4 border-gray-600 shadow-lg mb-4">
               <span className="text-5xl font-bold">
@@ -133,13 +137,13 @@ const Profile: React.FC = () => {
                   user?.isActive ? "text-green-400" : "text-red-400"
                 }`}
               >
-                {user?.isActive ? "Active" : "Deactivated"}
+                {user?.isActive ? "Deactivated" : "Active"}
               </span>
             </div>
             <div className="p-4 bg-gray-700/50 rounded-lg backdrop-blur-md border border-gray-600 shadow-lg">
               <p className="text-sm text-gray-400 font-medium">User ID</p>
-              <span className="text-lg font-bold font-mono text-white break-words">
-                {user?._id}
+              <span className="text-lg font-bold font-mono text-white/[50] break-words">
+                10654
               </span>
             </div>
           </div>

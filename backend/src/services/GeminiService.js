@@ -96,7 +96,6 @@ Focus on empathy, actionable insights, and respect for the user's emotional stat
       
       const parsed = JSON.parse(jsonMatch[0]);
       
-      // Validate required fields and provide defaults
       return {
         overallMood: this.validateMood(parsed.overallMood) || 'neutral',
         moodScore: this.validateMoodScore(parsed.moodScore) || 5,

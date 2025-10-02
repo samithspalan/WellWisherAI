@@ -313,34 +313,6 @@ const WellnessReminders = () => {
             </CardContent>
           </Card>
 
-          {/* Reminder Settings */}
-          <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <Settings className="h-5 w-5 text-primary" />
-                Quick Settings
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="text-sm">Sound Notifications</span>
-                  <Switch defaultChecked />
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-sm">Push Notifications</span>
-                  <Switch defaultChecked />
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-sm">Weekend Reminders</span>
-                  <Switch />
-                </div>
-                <Button variant="outline" size="sm" className="w-full">
-                  Customize Notifications
-                </Button>
-              </div>
-            </CardContent>
-          </Card>
         </div>
       </div>
     </div>

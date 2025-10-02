@@ -171,18 +171,8 @@ const WellnessDashboard = () => {
                       </div>
                     </div>
                     <div className="flex items-center gap-2 mt-3">
-                      <Badge variant="secondary" className="text-xs">
-                        Active Session
-                      </Badge>
-                      <Badge variant={wellnessScore >= 70 ? "default" : "destructive"} className="text-xs">
-                        {wellnessScore >= 70 ? "Good" : "Needs Attention"} Health Status
-                      </Badge>
+                     
                     </div>
-                  </div>
-                  <div className="text-right space-y-1">
-                    <div className="text-2xl font-bold text-foreground">{wellnessScore}%</div>
-                    <div className="text-xs text-muted-foreground">Wellness Score</div>
-                    <div className="text-xs text-emerald-600 font-medium">{moodTrend} vs last week</div>
                   </div>
                 </div>
               </CardHeader>
